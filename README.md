@@ -1,43 +1,72 @@
+👋 Olá! Eu sou a Wedlla Ramos
 
-# 👋 Olá, eu sou Wedlla Ramos
-
-🎯 **Frontend Developer**  
-💻 Especialista em **HTML | CSS | JavaScript | React**  
-🚀 Criando interfaces modernas e responsivas.  
-📢 Aberta a oportunidades para colaborar em projetos inovadores.
-
----
-
-## 🛠️ Tecnologias & Ferramentas
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 Badge">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3 Badge">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript Badge">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Badge">
-</p>
+🌟 Desenvolvedora em constante evolução — e sem medo de colocar a mão no código!
+Último mês por aqui? Insano. Produtivo. Cheio de crescimento.
+Venho colocando em prática um ritmo de estudo e projetos que me ajudaram a fortalecer minhas habilidades em HTML, CSS, JavaScript, responsividade e criação de interfaces modernas.
+Meu GitHub virou meu laboratório — e, aos poucos, dá pra ver a minha evolução tomando forma nos projetos.
 
 ---
 
-## 📌 Sobre mim
-- 🌍 Localização: **Brasil, Maceió - AL**
-- 📫 Contato: **wedllaoramos@gmail.com**
+🚀 Minha evolução recente
+No último mês, foquei em:
+
+Construção de landing pages completas e temáticas
+Aperfeiçoamento do HTML semântico
+Melhor responsividade e microinterações
+Organização mais clara do código
+Experimentos com jQuery, animações e componentes dinâmicos
+Consolidação do meu estilo visual como desenvolvedora
+
+Esse crescimento aparece diretamente nos meus projetos mais recentes — desde páginas temáticas (como Mario) até landing pages altamente visuais (como cafeterias e restaurantes).
 
 ---
 
-## 📂 Projetos em Destaque
-- [Wingardium](https://github.com/wedllaramos/wingardium)  
-  Plataforma para cafeteria com integração de pagamentos e design responsivo.
+🛠️ Tecnologias que uso atualmente
 
-- [Landing Page](https://github.com/wedllaramos/landing-page)  
-  Projeto com HTML, CSS e animações modernas.
+Aqui estão as tecnologias que mais venho utilizando nos meus projetos:
+  https://img.shields.io/badge/HTML5-E44D26?style=for-the-badge&logo=html5&logoColor=white
+  https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white
+  https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black
+  https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB
 
 ---
 
-## 📊 Estatísticas do GitHub
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=wedllaramos&show_icons=true&theme=radical" alt="GitHub Stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wedllaramos&layout=compact&theme=radical" alt="Top Languages">
-</p>
+📊 Estatísticas do meu GitHub
+
+🔥 Minhas estatísticas gerais
+
+https://github-readme-stats.vercel.app/api?username=wedllaramos&show_icons=true&theme=radical
+
+💬 Linguagens mais usadas
+
+https://github-readme-stats.vercel.app/api/top-langs/?username=wedllaramos&layout=compact&theme=radical
+
+🧪 Streak — meus dias seguidos de código
+
+https://github-readme-streak-stats.herokuapp.com/?user=wedllaramos&theme=radical
+
+---
+
+📁 Projetos Recentes
+☕ Cafeteria Landing Page
+Landing moderna, com menu, galeria e seções completas.
+🔗 https://github.com/wedllaramos/Cafeteria-Landing-Page
+🍽️ Restaurante Dev
+Landing responsiva com jQuery + ScrollReveal.
+🔗 https://github.com/wedllaramos/Restaurante-Dev
+🍄 Super Mario Form
+Página temática para praticar estilização e layout.
+🔗 https://github.com/wedllaramos/Super-Mario
+
+---
+
+🌱 O que estou estudando agora
+
+Aprimorar animações com CSS e JS
+Evoluir para estruturas mais robustas
+Trabalhar em mais projetos reais e completos
+Estudar React futuramente
+Criar interfaces cada vez mais fluidas e profissionais
 
 ---
 
