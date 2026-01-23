@@ -39,15 +39,17 @@ Aqui estão as tecnologias que mais venho utilizando nos meus projetos:
 
 🔥 Minhas estatísticas gerais
 
-https://github-readme-stats.vercel.app/api?username=wedllaramos&show_icons=true&theme=radical
+![Wedlla's GitHub stats](https://github-readme-stats.vercel.app/api?username=wedllaramos&show_icons=true&theme=radical&include_all_commits=true&count_private=true)
 
 💬 Linguagens mais usadas
 
-https://github-readme-stats.vercel.app/api/top-langs/?username=wedllaramos&layout=compact&theme=radical
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=wedllaramos&layout=compact&theme=radical)
+``
 
 🧪 Streak — meus dias seguidos de código
 
-https://github-readme-streak-stats.herokuapp.com/?user=wedllaramos&theme=radical
+![GitHub Streak](https://streak-stats.demolab.com?user=wedllaramos&theme=radical)
 
 ---
 
