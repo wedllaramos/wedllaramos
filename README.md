@@ -39,7 +39,7 @@ Aqui estão as tecnologias que mais venho utilizando nos meus projetos:
 
 🔥 Minhas estatísticas gerais
 
-![Estatísticas](https://github-readme-stats.vercel.app/api?username=wedllaramos&show_icons=true&theme=radical&include_all_commits=true&count_private=true)
+![Minhas estatísticas](https://github-readme-stats.vercel.app/api?username=wedllaramos&show_icons=true&theme=radical&hide_rank=false&cache_seconds=7200)
 
 💬 Linguagens mais usadas
 
