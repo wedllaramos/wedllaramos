@@ -54,12 +54,15 @@ Aqui estão as tecnologias que mais venho utilizando nos meus projetos:
 ---
 
 📁 Projetos Recentes
+
 ☕ Cafeteria Landing Page
 Landing moderna, com menu, galeria e seções completas.
 🔗 https://github.com/wedllaramos/Cafeteria-Landing-Page
+
 🍽️ Restaurante Dev
 Landing responsiva com jQuery + ScrollReveal.
 🔗 https://github.com/wedllaramos/Restaurante-Dev
+
 🍄 Super Mario Form
 Página temática para praticar estilização e layout.
 🔗 https://github.com/wedllaramos/Super-Mario
