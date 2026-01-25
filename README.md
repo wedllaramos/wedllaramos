@@ -8,6 +8,7 @@ Meu GitHub virou meu laboratório — e, aos poucos, dá pra ver a minha evoluç
 ---
 
 🚀 Minha evolução recente
+
 No último mês, foquei em:
 
 Construção de landing pages completas e temáticas
@@ -71,10 +72,10 @@ Página temática para praticar estilização e layout.
 
 🌱 O que estou estudando agora
 
-Aprimorar animações com CSS e JS
-Evoluir para estruturas mais robustas
-Trabalhar em mais projetos reais e completos
-Criar interfaces cada vez mais fluidas e profissionais
+  Aprimorar animações com CSS e JS
+  Evoluir para estruturas mais robustas
+  Trabalhar em mais projetos reais e completos
+  Criar interfaces cada vez mais fluidas e profissionais
 
 ---
 
