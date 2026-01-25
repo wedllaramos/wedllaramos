@@ -74,7 +74,6 @@ Página temática para praticar estilização e layout.
 Aprimorar animações com CSS e JS
 Evoluir para estruturas mais robustas
 Trabalhar em mais projetos reais e completos
-Estudar React futuramente
 Criar interfaces cada vez mais fluidas e profissionais
 
 ---
