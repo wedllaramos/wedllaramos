@@ -1,15 +1,20 @@
-<img src="./7540edae-6178-40a1-9c8b-db5456bc3801.webp" alt="Wedlla Ramos acenando" width="128" align="right" />
-
-# Olá, eu sou a Wedlla Ramos 👋 `</wedllaRamos>`
-
-**Técnica de Distribuição de Campo 1** em transição para **Engenharia de Software (Full Stack)** — Maceió, AL.  
-Cursando o **1º período de Engenharia de Software na Descomplica** e **50% da formação Full Stack no DevClub** (8 certificados emitidos).
-
-🔗 **Portfólio:** [wedllaramos.github.io/Portfolio-Wedlla-Ramos](https://wedllaramos.github.io/Portfolio-Wedlla-Ramos/)  
-💼 **LinkedIn:** [linkedin.com/in/wedllaramos](https://www.linkedin.com/in/wedllaramos)  
-✉️ **E-mail:** wedllaoramos@gmail.com
-
-<br clear="right" />
+<table>
+  <tr>
+    <td valign="middle">
+      <h1>Olá, eu sou a Wedlla Ramos 👋 <code>&lt;/wedllaRamos&gt;</code></h1>
+      <p><strong>Técnica de Distribuição de Campo 1</strong> em transição para <strong>Engenharia de Software (Full Stack)</strong> — Maceió, AL.<br>
+      Cursando o <strong>1º período de Engenharia de Software na Descomplica</strong> e <strong>50% da formação Full Stack no DevClub</strong> (8 certificados emitidos).</p>
+      <p>
+        🔗 <strong>Portfólio:</strong> <a href="https://wedllaramos.github.io/Portfolio-Wedlla-Ramos/">wedllaramos.github.io/Portfolio-Wedlla-Ramos</a><br>
+        💼 <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/wedllaramos">linkedin.com/in/wedllaramos</a><br>
+        ✉️ <strong>E-mail:</strong> wedllaoramos@gmail.com
+      </p>
+    </td>
+    <td valign="middle" align="right" width="145">
+      <img src="./7540edae-6178-40a1-9c8b-db5456bc3801.webp" alt="Wedlla Ramos acenando" width="128" />
+    </td>
+  </tr>
+</table>
 
 ---
 
