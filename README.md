@@ -1,3 +1,5 @@
+<img src="./assets/wave-avatar.webp" alt="Wedlla Ramos acenando" width="128" align="right" />
+
 # Olá, eu sou a Wedlla Ramos 👋 `</wedllaRamos>`
 
 **Técnica de Distribuição de Campo 1** em transição para **Engenharia de Software (Full Stack)** — Maceió, AL.  
