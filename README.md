@@ -1,4 +1,4 @@
-<img src="./assets/wave-avatar.webp" alt="Wedlla Ramos acenando" width="128" align="right" />
+<img src="./7540edae-6178-40a1-9c8b-db5456bc3801.webp" alt="Wedlla Ramos acenando" width="128" align="right" />
 
 # Olá, eu sou a Wedlla Ramos 👋 `</wedllaRamos>`
 
