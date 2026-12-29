@@ -9,6 +9,8 @@ Cursando o **1º período de Engenharia de Software na Descomplica** e **50% da 
 💼 **LinkedIn:** [linkedin.com/in/wedllaramos](https://www.linkedin.com/in/wedllaramos)  
 ✉️ **E-mail:** wedllaoramos@gmail.com
 
+<br clear="right" />
+
 ---
 
 ## 🛠️ Tecnologias e Ferramentas
