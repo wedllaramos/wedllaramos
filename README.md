@@ -47,6 +47,12 @@
 
 ---
 
+## 📊 Estatísticas e Linguagens
+
+![GitHub Metrics](./github-metrics.svg)
+
+---
+
 ## 🔥 Streak & Estatísticas
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=wedllaramos&theme=radical&hide_border=true)](https://git.io/streak-stats)
