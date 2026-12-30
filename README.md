@@ -11,7 +11,7 @@
       </p>
     </td>
     <td valign="middle" align="right" width="145">
-      <img src="./avatar.gif" alt="Wedlla Ramos acenando" width="128" />
+      <img src="./avatar.gif" width="120" alt="Avatar acenando" />
     </td>
   </tr>
 </table>
